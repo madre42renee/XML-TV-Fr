@@ -1,0 +1,102 @@
+{
+  "TF1.fr": {
+    "name": "TF1",
+    "icon": "https://i.imgur.com/QxHt9NC.png"
+  },
+  "France2.fr": {
+    "name": "France 2",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/France_2_2018.svg/960px-France_2_2018.svg.png"
+  },
+  "France3.fr": {
+    "name": "France 3",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png"
+  },
+  "France4.fr": {
+    "name": "France 4",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png"
+  },
+  "France5.fr": {
+    "name": "France 5",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png"
+  },
+  "M6.fr": {
+    "name": "M6",
+    "icon": "https://i.imgur.com/7GVp3fW.png"
+  },
+  "arte.fr": {
+    "name": "arte (France)",
+    "icon": "https://i.imgur.com/ecXMjNl.png"
+  },
+  "LCP.fr": {
+    "name": "LCP",
+    "icon": "https://i.imgur.com/k7UImOJ.png"
+  },
+  "W9.fr": {
+    "name": "W9",
+    "icon": "https://i.imgur.com/reYeMuE.png"
+  },
+  "TMC.fr": {
+    "name": "TMC",
+    "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png"
+  },
+  "TFX.fr": {
+    "name": "TFX",
+    "icon": "https://i.imgur.com/d91GcVf.png"
+  },
+  "Gulli.fr": {
+    "name": "Gulli",
+    "icon": "https://i.imgur.com/kqYssbW.png"
+  },
+  "BFMTV.fr": {
+    "name": "BFM TV",
+    "icon": "https://i.imgur.com/YJCcczD.png"
+  },
+  "CNews.fr": {
+    "name": "CNews",
+    "icon": "https://i.imgur.com/sSNhk2g.png"
+  },
+  "LCI.fr": {
+    "name": "LCI",
+    "icon": "https://i.imgur.com/DED8EXs.png"
+  },
+  "Franceinfo.fr": {
+    "name": "Franceinfo",
+    "icon": "https://i.imgur.com/eITXz6A.png"
+  },
+  "CStar.fr": {
+    "name": "C Star",
+    "icon": "https://i.imgur.com/w4kAX1V.png"
+  },
+  "T18.fr": {
+    "name": "T18",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png"
+  },
+  "NOVO19.fr": {
+    "name": "NOVO19",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png"
+  },
+  "TF1SeriesFilms.fr": {
+    "name": "TF1 Series Films",
+    "icon": "https://i.imgur.com/4CJIDKQ.png"
+  },
+  "LEquipe.fr": {
+    "name": "L'Equipe",
+    "icon": "https://i.imgur.com/t35zhM9.png"
+  },
+  "6ter.fr": {
+    "name": "6ter",
+    "icon": "https://i.imgur.com/2nd5Cox.png"
+  },
+  "RMCStory.fr": {
+    "name": "RMC Story",
+    "icon": "https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png"
+  },
+  "RMCDecouverte.fr": {
+    "name": "RMC Decouverte",
+    "icon": "https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png"
+  },
+  "RMCLife.fr": {
+    "name": "RMC Life",
+    "icon": "https://img1.dc2.oqee.net/channel_pictures/3606/w512"
+  }
+}
