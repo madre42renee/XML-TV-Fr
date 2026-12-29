@@ -1,3 +1,4 @@
+# Fabrique le guide des programmes chaque matin. FreePlayer le lit dans var/export/.
 name: EPG
 on:
   schedule:
