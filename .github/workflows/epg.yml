@@ -1,0 +1,25 @@
+name: EPG
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: curl, zip, mbstring, xml, dom, simplexml, xmlreader, libxml, pcntl, posix, intl
+      - run: composer install --no-interaction
+      - run: php manager.php export
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -f var/export/
+          git commit -m "MAJ EPG" || exit 0
+          git push

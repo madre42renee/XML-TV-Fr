@@ -1,0 +1,886 @@
+{
+  "TF1.fr": {
+    "name": "TF1",
+    "icon": "https://i.imgur.com/QxHt9NC.png"
+  },
+  "France2.fr": {
+    "name": "France 2",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/France_2_2018.svg/960px-France_2_2018.svg.png"
+  },
+  "France3.fr": {
+    "name": "France 3",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png"
+  },
+  "France4.fr": {
+    "name": "France 4",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png"
+  },
+  "France5.fr": {
+    "name": "France 5",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png"
+  },
+  "M6.fr": {
+    "name": "M6",
+    "icon": "https://i.imgur.com/7GVp3fW.png"
+  },
+  "arte.fr": {
+    "name": "arte (France)",
+    "icon": "https://i.imgur.com/ecXMjNl.png"
+  },
+  "LCP.fr": {
+    "name": "LCP",
+    "icon": "https://i.imgur.com/k7UImOJ.png"
+  },
+  "W9.fr": {
+    "name": "W9",
+    "icon": "https://i.imgur.com/reYeMuE.png"
+  },
+  "TMC.fr": {
+    "name": "TMC",
+    "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png"
+  },
+  "TFX.fr": {
+    "name": "TFX",
+    "icon": "https://i.imgur.com/d91GcVf.png"
+  },
+  "Gulli.fr": {
+    "name": "Gulli",
+    "icon": "https://i.imgur.com/kqYssbW.png"
+  },
+  "BFMTV.fr": {
+    "name": "BFM TV",
+    "icon": "https://i.imgur.com/YJCcczD.png"
+  },
+  "CNews.fr": {
+    "name": "CNews",
+    "icon": "https://i.imgur.com/sSNhk2g.png"
+  },
+  "LCI.fr": {
+    "name": "LCI",
+    "icon": "https://i.imgur.com/DED8EXs.png"
+  },
+  "Franceinfo.fr": {
+    "name": "Franceinfo",
+    "icon": "https://i.imgur.com/eITXz6A.png"
+  },
+  "CStar.fr": {
+    "name": "C Star",
+    "icon": "https://i.imgur.com/w4kAX1V.png"
+  },
+  "T18.fr": {
+    "name": "T18",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png"
+  },
+  "NOVO19.fr": {
+    "name": "NOVO19",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png"
+  },
+  "TF1SeriesFilms.fr": {
+    "name": "TF1 Series Films",
+    "icon": "https://i.imgur.com/4CJIDKQ.png"
+  },
+  "LEquipe.fr": {
+    "name": "L'Equipe",
+    "icon": "https://i.imgur.com/t35zhM9.png"
+  },
+  "6ter.fr": {
+    "name": "6ter",
+    "icon": "https://i.imgur.com/2nd5Cox.png"
+  },
+  "RMCStory.fr": {
+    "name": "RMC Story",
+    "icon": "https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png"
+  },
+  "RMCDecouverte.fr": {
+    "name": "RMC Decouverte",
+    "icon": "https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png"
+  },
+  "RMCLife.fr": {
+    "name": "RMC Life",
+    "icon": "https://img1.dc2.oqee.net/channel_pictures/3606/w512"
+  },
+  "BFMAlsace.fr": {
+    "name": "BFM Alsace",
+    "icon": "https://i.imgur.com/iRsbEpg.png"
+  },
+  "BFMCotedAzur.fr": {
+    "name": "BFM Cote d'Azur",
+    "icon": "https://i.imgur.com/iiVFvIw.png"
+  },
+  "BFMDICIAlpesduSud.fr": {
+    "name": "BFM DICI Alpes du Sud",
+    "icon": "https://i.imgur.com/bV77l68.png"
+  },
+  "BFMDICIHauteProvence.fr": {
+    "name": "BFM DICI Haute-Provence",
+    "icon": "https://i.imgur.com/bV77l68.png"
+  },
+  "BFMGrandLille.fr": {
+    "name": "BFM Grand Lille",
+    "icon": "https://i.imgur.com/HE5xP0r.png"
+  },
+  "BFMGrandLittoral.fr": {
+    "name": "BFM Grand Littoral",
+    "icon": "https://i.imgur.com/j7F9MwH.png"
+  },
+  "BFMLyon.fr": {
+    "name": "BFM Lyon",
+    "icon": "https://i.imgur.com/0uiiZRo.png"
+  },
+  "BFMMarseille.fr": {
+    "name": "BFM Marseille",
+    "icon": "https://i.imgur.com/h7t0l6q.png"
+  },
+  "BFMNormandie.fr": {
+    "name": "BFM Normandie",
+    "icon": "https://i.imgur.com/WWWQ44G.png"
+  },
+  "BFMVar.fr": {
+    "name": "BFM Var",
+    "icon": "https://i.imgur.com/vp1oVj3.png"
+  },
+  "LeFigaroTVIledeFrance.fr": {
+    "name": "Le Figaro TV Ile-de-France",
+    "icon": "https://i.imgur.com/a8RuRUQ.png"
+  },
+  "MoselleTV.fr": {
+    "name": "Moselle TV",
+    "icon": "https://i.imgur.com/hrm5QnU.png"
+  },
+  "TebeoTV.fr": {
+    "name": "Tebeo TV (576i)",
+    "icon": "https://i.imgur.com/WdZWBEd.png"
+  },
+  "TV7Colmar.fr": {
+    "name": "TV7 Colmar",
+    "icon": "https://i.imgur.com/kSdGi43.png"
+  },
+  "TV78.fr": {
+    "name": "TV78",
+    "icon": "https://i.imgur.com/stzE1Ij.png"
+  },
+  "TVR.fr": {
+    "name": "TVR (France)",
+    "icon": "https://www.tvr.bzh/favicon-1024.png"
+  },
+  "ViaMatele.fr": {
+    "name": "ViaMatele",
+    "icon": "https://i.imgur.com/XVCV9rj.png"
+  },
+  "ViaOccitanie.fr": {
+    "name": "ViaOccitanie",
+    "icon": "https://i.imgur.com/NzuKt1R.png"
+  },
+  "viaTelePaese.fr": {
+    "name": "viaTelePaese",
+    "icon": "https://i.imgur.com/TLZsAKK.png"
+  },
+  "VosgesTV.fr": {
+    "name": "Vosges TV",
+    "icon": "https://i.imgur.com/7y7ancc.png"
+  },
+  "13emeRue.fr": {
+    "name": "13eme Rue",
+    "icon": "https://i.imgur.com/k0DCMTL.png"
+  },
+  "20MinutesTV.fr": {
+    "name": "20 Minutes TV",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/20_Minutes_TV_IDF_logo_%282023%29.png/960px-20_Minutes_TV_IDF_logo_%282023%29.png"
+  },
+  "AB1.fr": {
+    "name": "AB1",
+    "icon": "https://i.imgur.com/9C7UsOe.png"
+  },
+  "Action.fr": {
+    "name": "Action",
+    "icon": "https://i.imgur.com/Zv9VsVq.png"
+  },
+  "ADNTVPlus.fr": {
+    "name": "ADN TV+",
+    "icon": "https://i.imgur.com/HQZQyWt.png"
+  },
+  "Africa24.fr": {
+    "name": "Africa 24",
+    "icon": "https://africa24tv.com/wp-content/uploads/2021/09/logo.png"
+  },
+  "Africa24English.fr": {
+    "name": "Africa 24 English",
+    "icon": "https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png"
+  },
+  "Africa24Sport.fr": {
+    "name": "Africa 24 Sport",
+    "icon": "https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1"
+  },
+  "AlerteaMalibu.us": {
+    "name": "Alerte a Malibu",
+    "icon": "https://i.imgur.com/hBiB6uk.png"
+  },
+  "AlpedHuezTV.fr": {
+    "name": "Alpe d'Huez TV",
+    "icon": "https://i.imgur.com/090tCQ5.png"
+  },
+  "Animaux.fr": {
+    "name": "Animaux",
+    "icon": "https://i.imgur.com/FM9FVAG.png"
+  },
+  "AntenneReunion.fr": {
+    "name": "Antenne Reunion",
+    "icon": "https://i.imgur.com/EPIMMaB.png"
+  },
+  "Automotolachaine.fr": {
+    "name": "Automoto la chaine",
+    "icon": "https://i.imgur.com/ebf2uc7.png"
+  },
+  "BFM2.fr": {
+    "name": "BFM2",
+    "icon": "https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg"
+  },
+  "BFMBusiness.fr": {
+    "name": "BFM Business",
+    "icon": "https://i.imgur.com/psqIHn4.png"
+  },
+  "BFMTechCo.fr": {
+    "name": "BFM Tech & Co",
+    "icon": "https://i.imgur.com/FQ0FpXV.png"
+  },
+  "Boomerang.fr": {
+    "name": "Boomerang (France)",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
+  },
+  "BrionnaisTV.fr": {
+    "name": "Brionnais TV",
+    "icon": "https://i.imgur.com/y94bhqX.jpg"
+  },
+  "BTLTV.nl": {
+    "name": "BTL TV (Netherlands)",
+    "icon": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo"
+  },
+  "Caillou.fr": {
+    "name": "Caillou",
+    "icon": "https://i.imgur.com/RgKaoe4.png"
+  },
+  "CanalJ.fr": {
+    "name": "Canal J",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png"
+  },
+  "CanalPlusSport.fr": {
+    "name": "Canal+ Sport",
+    "icon": "https://i.imgur.com/EOXnU15.png"
+  },
+  "CannesLerinsTV.fr": {
+    "name": "Cannes Lerins TV",
+    "icon": "https://i.imgur.com/atlgnum.png"
+  },
+  "ChassePeche.fr": {
+    "name": "Chasse & Peche",
+    "icon": "https://i.imgur.com/ZIS2ZQ1.png"
+  },
+  "Cine666byPlutoTV.de": {
+    "name": "Cine 666 by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png"
+  },
+  "CineActionbyPlutoTV.de": {
+    "name": "Cine Action by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png"
+  },
+  "CinebyPlutoTV.de": {
+    "name": "Cine by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png"
+  },
+  "CineCatastrophebyPlutoTV.de": {
+    "name": "Cine Catastrophe by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/65a69ef53af63d000825e0ee/colorLogoPNG_1751272916058.png"
+  },
+  "CinedAsiebyPlutoTV.de": {
+    "name": "Cine d'Asie by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png"
+  },
+  "CineHorreurbyPlutoTV.de": {
+    "name": "Cine Horreur by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png"
+  },
+  "CineNanar.fr": {
+    "name": "Cine Nanar",
+    "icon": "https://i.imgur.com/YnUZd3W.png"
+  },
+  "CineRetrobyPlutoTV.de": {
+    "name": "Cine Retro by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png"
+  },
+  "CineRomancebyPlutoTV.de": {
+    "name": "Cine Romance by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png"
+  },
+  "CineSciFibyPlutoTV.de": {
+    "name": "Cine Sci-Fi by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png"
+  },
+  "CineThrillersbyPlutoTV.de": {
+    "name": "Cine Thrillers by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png"
+  },
+  "CineWestern.fr": {
+    "name": "Cine Western (France)",
+    "icon": "https://i.imgur.com/tteOFkL.png"
+  },
+  "CineWesternbyPlutoTV.de": {
+    "name": "Cine Western by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png"
+  },
+  "CinePlusClassic.fr": {
+    "name": "Cine+ Classic",
+    "icon": "https://i.imgur.com/y2zeLS3.jpeg"
+  },
+  "CinePlusFrisson.fr": {
+    "name": "Cine+ Frisson",
+    "icon": "https://i.imgur.com/MwFtbnR.jpeg"
+  },
+  "ClubbingTV.us": {
+    "name": "Clubbing TV France",
+    "icon": "https://i.imgur.com/MyiA92q.png"
+  },
+  "CNEWSPRIME.fr": {
+    "name": "CNEWS PRIME",
+    "icon": "https://www.cnews.fr/themes/cnews/img/cnews-prime.png"
+  },
+  "ComedyCentral.fr": {
+    "name": "Comedy Central (France)",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png"
+  },
+  "CrimeDistrict.fr": {
+    "name": "Crime District",
+    "icon": "https://i.imgur.com/WQJ6Lbk.png"
+  },
+  "DBMTV.fr": {
+    "name": "DBM TV",
+    "icon": "https://i.imgur.com/ab6p2SW.png"
+  },
+  "DetectiveConan.us": {
+    "name": "Detective Conan France",
+    "icon": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512"
+  },
+  "DiscoveryChannel.fr": {
+    "name": "Discovery Channel (France)",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png"
+  },
+  "DisneyChannel.fr": {
+    "name": "Disney Channel (France)",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg"
+  },
+  "DisneyJr.fr": {
+    "name": "Disney Jr. (France)",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"
+  },
+  "DossiersFBI.us": {
+    "name": "Dossiers FBI",
+    "icon": "https://i.imgur.com/8Zx6dA7.png"
+  },
+  "EmotionL.fr": {
+    "name": "Emotion L",
+    "icon": "https://i.imgur.com/MP34aaj.png"
+  },
+  "Equidia.fr": {
+    "name": "Equidia",
+    "icon": "https://i.imgur.com/QPpbRcZ.png"
+  },
+  "EuronewsFrench.fr": {
+    "name": "Euronews French",
+    "icon": "https://i.imgur.com/8t9mdg9.png"
+  },
+  "Europe1TV.fr": {
+    "name": "Europe 1 TV",
+    "icon": "https://i.ibb.co/rGqB5FcH/Europe1-TV.png"
+  },
+  "Eurosport1.fr": {
+    "name": "Eurosport 1",
+    "icon": "https://i.imgur.com/olQJgm7.png"
+  },
+  "Eurosport2.fr": {
+    "name": "Eurosport 2",
+    "icon": "https://i.imgur.com/f56dHgR.png"
+  },
+  "EvandisGospelTV.fr": {
+    "name": "Evandis Gospel TV",
+    "icon": "https://i.imgur.com/v8TiqhH.png"
+  },
+  "FashionTVParisLOriginal.fr": {
+    "name": "FashionTV Paris L'Original",
+    "icon": "https://i.imgur.com/GFTAN5Q.png"
+  },
+  "FashionTVSecrets.fr": {
+    "name": "FashionTV Secrets",
+    "icon": "https://i.ibb.co/fVGJyCC8/w512.png"
+  },
+  "FIFAPlus.uk": {
+    "name": "FIFA+ French",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png"
+  },
+  "France24.fr": {
+    "name": "France 24",
+    "icon": "https://i.imgur.com/u8N6uoj.png"
+  },
+  "Francophonie24.fr": {
+    "name": "Francophonie24",
+    "icon": "https://i.imgur.com/uM1v1sd.png"
+  },
+  "FrequenceNovelas.fr": {
+    "name": "Frequence Novelas",
+    "icon": "https://i.imgur.com/fEjNAps.png"
+  },
+  "GenerationsTV.fr": {
+    "name": "Generations TV",
+    "icon": "https://i.imgur.com/NgBrDMe.png"
+  },
+  "GolfPlus.fr": {
+    "name": "Golf +",
+    "icon": "https://i.imgur.com/WHnddkg.png"
+  },
+  "Gong.fr": {
+    "name": "Gong",
+    "icon": "https://i.imgur.com/lA9UFMG.png"
+  },
+  "HANDICAPTV.fr": {
+    "name": "HANDICAP TV",
+    "icon": "https://i.imgur.com/vXbAeD0.png"
+  },
+  "Heleneetlesgarcons.us": {
+    "name": "Helene et les garcons",
+    "icon": "https://i.imgur.com/EjjzjF9.png"
+  },
+  "HistoireTV.fr": {
+    "name": "Histoire TV",
+    "icon": "https://i.imgur.com/hxuJXll.png"
+  },
+  "ILTV.fr": {
+    "name": "ILTV",
+    "icon": "https://i.imgur.com/fVhrJHK.png"
+  },
+  "InazumaEleven.us": {
+    "name": "Inazuma Eleven",
+    "icon": "https://i.imgur.com/pLv0T3D.png"
+  },
+  "IntoCrime.fr": {
+    "name": "Into Crime",
+    "icon": "https://i.imgur.com/43at4M2.png"
+  },
+  "InvestigationbyPlutoTV.de": {
+    "name": "Investigation by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png"
+  },
+  "InvestigationDiscovery.fr": {
+    "name": "Investigation Discovery (France)",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"
+  },
+  "KozoomTV.fr": {
+    "name": "Kozoom TV",
+    "icon": "https://i.imgur.com/M1Ee79b.png"
+  },
+  "KTO.fr": {
+    "name": "KTO",
+    "icon": "https://i.imgur.com/EY6TsdV.png"
+  },
+  "Lemiracledelamour.us": {
+    "name": "Le miracle de l'amour",
+    "icon": "https://i.imgur.com/3Xz4hjD.png"
+  },
+  "LesAnneesfac.us": {
+    "name": "Les Annees fac",
+    "icon": "https://i.imgur.com/M1OjaB0.png"
+  },
+  "Lesfillesdacote.us": {
+    "name": "Les filles d'a cote",
+    "icon": "https://i.imgur.com/dxipSaQ.png"
+  },
+  "LesNouveauxDetectives.us": {
+    "name": "Les Nouveaux Detectives",
+    "icon": "https://i.imgur.com/ego8ozn.png"
+  },
+  "LittoralFMTV.fr": {
+    "name": "Littoral FM TV",
+    "icon": "https://i.imgur.com/DCZKAQ1.png"
+  },
+  "LouisLaBrocante.us": {
+    "name": "Louis La Brocante",
+    "icon": "https://i.imgur.com/I1w7rFb.png"
+  },
+  "M6Music.fr": {
+    "name": "M6 Music",
+    "icon": "https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630"
+  },
+  "Mangas.fr": {
+    "name": "Mangas",
+    "icon": "https://i.imgur.com/wmmEOza.png"
+  },
+  "MCMPop.fr": {
+    "name": "MCM Pop",
+    "icon": "https://i.imgur.com/j31lBL7.png"
+  },
+  "MCMTop.fr": {
+    "name": "MCM Top (France)",
+    "icon": "https://i.imgur.com/EVtWQLd.png"
+  },
+  "MDL.fr": {
+    "name": "MDL",
+    "icon": "https://i.imgur.com/REN30bx.png"
+  },
+  "Melody.fr": {
+    "name": "Melody",
+    "icon": "https://i.imgur.com/9GVyQ6x.png"
+  },
+  "Mezzo.fr": {
+    "name": "Mezzo",
+    "icon": "https://i.imgur.com/auNdGeW.png"
+  },
+  "MezzoLive.fr": {
+    "name": "Mezzo Live",
+    "icon": "https://i.imgur.com/H9ytKPN.png"
+  },
+  "MonteCarloDigitalTelevision.fr": {
+    "name": "Monte Carlo Digital Television",
+    "icon": "https://i.imgur.com/99h8F1y.jpeg"
+  },
+  "MotorvisionPlus.de": {
+    "name": "Motorvision+",
+    "icon": "https://i.imgur.com/5cs5GkJ.png"
+  },
+  "MrBeanAnimated.uk": {
+    "name": "Mr Bean Animated FR",
+    "icon": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png"
+  },
+  "MTV.fr": {
+    "name": "MTV (France)",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png"
+  },
+  "MTVCLASSICS.de": {
+    "name": "MTV CLASSICS",
+    "icon": "https://images.pluto.tv/channels/5f92b56a367e170007cd43f4/colorLogoPNG.png"
+  },
+  "MuseumTVFrench.fr": {
+    "name": "Museum TV French",
+    "icon": "https://i.imgur.com/WbjURLo.png"
+  },
+  "MyZenTV.fr": {
+    "name": "MyZen TV",
+    "icon": "https://i.imgur.com/fIi8o0C.png"
+  },
+  "NatureTime.ca": {
+    "name": "NatureTime France",
+    "icon": "https://i.imgur.com/72JmyjM.png"
+  },
+  "Nickelodeon.fr": {
+    "name": "Nickelodeon (France)",
+    "icon": "https://i.imgur.com/E84jnP8.png"
+  },
+  "NickelodeonJunior.fr": {
+    "name": "Nickelodeon Junior",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png"
+  },
+  "Nicktoons.fr": {
+    "name": "Nicktoons (France)",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg"
+  },
+  "NRJHits.fr": {
+    "name": "NRJ Hits",
+    "icon": "https://i.imgur.com/2xDVwOh.png"
+  },
+  "OnePiece.us": {
+    "name": "One Piece FR",
+    "icon": "https://i.imgur.com/XsvbAWR.png"
+  },
+  "P2MTV.fr": {
+    "name": "P2M TV",
+    "icon": "https://i.imgur.com/TrecSeG.png"
+  },
+  "ParisPremiere.fr": {
+    "name": "Paris Premiere",
+    "icon": "https://i.imgur.com/ily4bEm.png"
+  },
+  "PlutoTV90sClassics.de": {
+    "name": "Pluto TV 90's Classics",
+    "icon": "https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png"
+  },
+  "PlutoTVAnimaux.de": {
+    "name": "Pluto TV Animaux",
+    "icon": "https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png"
+  },
+  "PlutoTVANIMEGO.de": {
+    "name": "Pluto TV ANIME GO!",
+    "icon": "https://images.pluto.tv/channels/691b3669c48674840c3b832a/colorLogoPNG_1778491402325.png"
+  },
+  "PlutoTVAventure.de": {
+    "name": "Pluto TV Aventure",
+    "icon": "https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png"
+  },
+  "PlutoTVBrigadeCriminelle.de": {
+    "name": "Pluto TV Brigade Criminelle",
+    "icon": "https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png"
+  },
+  "PlutoTVComedie.de": {
+    "name": "Pluto TV Comedie",
+    "icon": "https://images.pluto.tv/channels/5f8eb91bb9b9e7000817e67f/colorLogoPNG.png"
+  },
+  "PlutoTVComediesCultes.de": {
+    "name": "Pluto TV Comedies Cultes",
+    "icon": "https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoPNG.png"
+  },
+  "PlutoTVCuisine.de": {
+    "name": "Pluto TV Cuisine",
+    "icon": "https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoPNG_1733440509319.png"
+  },
+  "PlutoTVDating.de": {
+    "name": "Pluto TV Dating",
+    "icon": "https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png"
+  },
+  "PlutoTVFrenchCollection.de": {
+    "name": "Pluto TV French Collection",
+    "icon": "https://images.pluto.tv/channels/62f3e0522443200008c567d7/colorLogoPNG.png"
+  },
+  "PlutoTVHistoire.de": {
+    "name": "Pluto TV Histoire",
+    "icon": "https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png"
+  },
+  "PlutoTVInside.de": {
+    "name": "Pluto TV Inside",
+    "icon": "https://images.pluto.tv/channels/5f8ed3892ed7bb000741a1d2/colorLogoPNG.png"
+  },
+  "PlutoTVKidsClassics.de": {
+    "name": "Pluto TV Kids Classics FR",
+    "icon": "https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png"
+  },
+  "PlutoTVPolar.de": {
+    "name": "Pluto TV Polar",
+    "icon": "https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoPNG.png"
+  },
+  "PlutoTVRetroToons.de": {
+    "name": "Pluto TV Retro Toons",
+    "icon": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png"
+  },
+  "PlutoTVSeriesFantastiques.de": {
+    "name": "Pluto TV Series Fantastiques",
+    "icon": "https://images.pluto.tv/channels/625ec7a1c853fd00073b38fd/colorLogoPNG_1775048560569.png"
+  },
+  "PlutoTVSuperKids.de": {
+    "name": "Pluto TV Super Kids",
+    "icon": "https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoPNG_1733440546104.png"
+  },
+  "PlutoTVTeen.de": {
+    "name": "Pluto TV Teen FR",
+    "icon": "https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png"
+  },
+  "PlutoTVTelerealiteFrance.de": {
+    "name": "Pluto TV Telerealite France",
+    "icon": "https://images.pluto.tv/channels/699865ccac36b147e74619fe/colorLogoPNG_1779788356699.png"
+  },
+  "PlutoTVToons.de": {
+    "name": "Pluto TV Toons FR",
+    "icon": "https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png"
+  },
+  "PuissanceTV.fr": {
+    "name": "Puissance TV",
+    "icon": "https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg"
+  },
+  "QwestTVJazzBeyond.fr": {
+    "name": "Qwest TV Jazz & Beyond",
+    "icon": "https://i.imgur.com/89yWH5L.png"
+  },
+  "RTFrance.fr": {
+    "name": "RT France",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png"
+  },
+  "RTL9.lu": {
+    "name": "RTL9",
+    "icon": "https://i.imgur.com/nFqjVNW.png"
+  },
+  "ScienceVieTV.fr": {
+    "name": "Science & Vie TV",
+    "icon": "https://i.imgur.com/9ELsSMI.png"
+  },
+  "SciFi.fr": {
+    "name": "SciFi",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg"
+  },
+  "ScreamIN.fr": {
+    "name": "ScreamIN",
+    "icon": "https://i.imgur.com/tGmKbil.png"
+  },
+  "SerieClub.fr": {
+    "name": "Serie Club",
+    "icon": "https://i.imgur.com/V8wRRg5.png"
+  },
+  "SeriesbyPlutoTV.de": {
+    "name": "Series by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoPNG_1775048963457.png"
+  },
+  "SonyOneBlacklist.fr": {
+    "name": "Sony One Blacklist",
+    "icon": "https://i.imgur.com/uJC8rXr.png"
+  },
+  "SonyOneFavoris.fr": {
+    "name": "Sony One Favoris",
+    "icon": "https://i.imgur.com/RO4AM4b.png"
+  },
+  "SonyOneHitsAction.fr": {
+    "name": "Sony One Hits Action",
+    "icon": "https://i.imgur.com/pXsZEsR.png"
+  },
+  "SonyOneHitsComedie.fr": {
+    "name": "Sony One Hits Comedie",
+    "icon": "https://i.imgur.com/8sHuxxS.png"
+  },
+  "Syfy.fr": {
+    "name": "Syfy",
+    "icon": "https://i.imgur.com/gUOXdjv.png"
+  },
+  "TeleGohelle.fr": {
+    "name": "TeleGohelle",
+    "icon": "https://i.imgur.com/Oa3Pwbf.png"
+  },
+  "Teva.fr": {
+    "name": "Teva",
+    "icon": "https://i.imgur.com/kDW0hN5.png"
+  },
+  "TiVi5Monde.fr": {
+    "name": "TiVi5 Monde",
+    "icon": "https://i.imgur.com/fVVKpmk.png"
+  },
+  "ToutlemondedetesteChris.de": {
+    "name": "Tout le monde deteste Chris",
+    "icon": "https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png"
+  },
+  "ToutelHistoire.fr": {
+    "name": "Toute l'Histoire",
+    "icon": "https://i.imgur.com/xRfyQYn.png"
+  },
+  "TraceAfrica.fr": {
+    "name": "Trace Africa",
+    "icon": "https://i.imgur.com/kPUkoS7.png"
+  },
+  "TraceAfrikora.fr": {
+    "name": "Trace Afrikora",
+    "icon": "https://i.imgur.com/CQDdnhp.png"
+  },
+  "TraceAyiti.fr": {
+    "name": "Trace Ayiti",
+    "icon": "https://i.imgur.com/KkJ6fet.png"
+  },
+  "TraceBrazuca.fr": {
+    "name": "Trace Brazuca",
+    "icon": "https://i.imgur.com/DFBocPu.png"
+  },
+  "TraceCaribbean.fr": {
+    "name": "Trace Caribbean",
+    "icon": "https://i.imgur.com/ZHD7Vxy.png"
+  },
+  "TraceGospel.fr": {
+    "name": "Trace Gospel",
+    "icon": "https://i.imgur.com/X0UmU3K.png"
+  },
+  "TraceJama.fr": {
+    "name": "Trace Jama",
+    "icon": "https://i.imgur.com/pthX34m.png"
+  },
+  "TraceKitoko.fr": {
+    "name": "Trace Kitoko",
+    "icon": "https://i.imgur.com/q6vkMrU.png"
+  },
+  "TraceLatina.fr": {
+    "name": "Trace Latina",
+    "icon": "https://i.imgur.com/CUVAi4u.png"
+  },
+  "TraceMboa.fr": {
+    "name": "Trace Mboa",
+    "icon": "https://i.imgur.com/cYwkCj2.png"
+  },
+  "TraceMuzika.fr": {
+    "name": "Trace Muzika",
+    "icon": "https://i.imgur.com/xsEGIXO.png"
+  },
+  "TraceMziki.fr": {
+    "name": "Trace Mziki",
+    "icon": "https://i.imgur.com/l3X9Gg4.png"
+  },
+  "TraceNaija.fr": {
+    "name": "Trace Naija",
+    "icon": "https://i.imgur.com/Rguekcp.png"
+  },
+  "TraceSportStars.fr": {
+    "name": "Trace Sport Stars",
+    "icon": "https://i.imgur.com/FabFP5A.png"
+  },
+  "TraceUrban.fr": {
+    "name": "Trace Urban",
+    "icon": "https://i.imgur.com/DLIbUMx.png"
+  },
+  "TraceVanillaIslands.fr": {
+    "name": "Trace Vanilla Islands",
+    "icon": "https://i.imgur.com/ngF58fe.png"
+  },
+  "TrueCrimebyPlutoTV.de": {
+    "name": "True Crime by Pluto TV",
+    "icon": "https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png"
+  },
+  "Turbo.de": {
+    "name": "Turbo",
+    "icon": "https://images.pluto.tv/channels/66f55c3955567d0008ef9b68/colorLogoPNG.png"
+  },
+  "TV3V.fr": {
+    "name": "TV3V",
+    "icon": "https://i.ibb.co/X2yd0zL/logo-tv3v.jpg"
+  },
+  "TV5MondeFranceBelgiumSwitzerlandMonaco.fr": {
+    "name": "TV5Monde France Belgium Switzerland Monaco",
+    "icon": "https://i.imgur.com/WmRbudc.png"
+  },
+  "TV5MondeInfo.fr": {
+    "name": "TV5Monde Info",
+    "icon": "https://i.imgur.com/AJx5Fy2.png"
+  },
+  "TV5MondeStyle.fr": {
+    "name": "TV5Monde Style",
+    "icon": "https://i.imgur.com/cwC7Q2V.png"
+  },
+  "TVAlsace.fr": {
+    "name": "TV Alsace",
+    "icon": "https://academie.kasumay.international/ico/radioalsace.png"
+  },
+  "TVBreizh.fr": {
+    "name": "TV Breizh",
+    "icon": "https://i.imgur.com/O8W4yhn.png"
+  },
+  "TVMonaco.mc": {
+    "name": "TV Monaco",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png"
+  },
+  "TVMulhouse.fr": {
+    "name": "TV Mulhouse",
+    "icon": "https://academie.kasumay.international/ico/radiomulhouse.png"
+  },
+  "TZiK.fr": {
+    "name": "TZiK",
+    "icon": "https://i.imgur.com/TAagRkn.png"
+  },
+  "UshuaiaTV.fr": {
+    "name": "Ushuaia TV",
+    "icon": "https://i.imgur.com/WjjlqbP.png"
+  },
+  "VoyagesSaveurs.es": {
+    "name": "Voyages & Saveurs",
+    "icon": "https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png"
+  },
+  "WalkerTexasRanger.us": {
+    "name": "Walker Texas Ranger",
+    "icon": "https://i.imgur.com/0N7EhuD.png"
+  },
+  "Yaquelaveritequicompte.us": {
+    "name": "Y'a que la verite qui compte",
+    "icon": "https://i.imgur.com/MDHN2Vc.png"
+  },
+  "ZeeOne.uk": {
+    "name": "Zee One French",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png"
+  },
+  "zenith.fr": {
+    "name": "zenith",
+    "icon": "https://znth.tv/images/logo.png"
+  }
+}
