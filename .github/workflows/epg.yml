@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 4 * * *"
   workflow_dispatch:
+  # Une correction des chaînes refait le guide tout de suite.
+  push:
+    branches: [master]
+    paths: ["config/**", "tools/alias.php", ".github/workflows/epg.yml"]
+concurrency:
+  group: epg
 permissions:
   contents: write
 jobs:
@@ -17,6 +23,7 @@ jobs:
           php-version: "8.3"
           extensions: curl, zip, mbstring, xml, dom, simplexml, xmlreader, libxml, pcntl, posix, intl
       - run: composer install --no-interaction
+      - run: php tools/alias.php
       - run: php manager.php export
       - run: |
           git config user.name "github-actions"

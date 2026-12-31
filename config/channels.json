@@ -11,6 +11,10 @@
     "name": "France 3",
     "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png"
   },
+  "France3CotedAzur.fr": {
+    "name": "France 3 Cote d'Azur",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png"
+  },
   "France4.fr": {
     "name": "France 4",
     "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png"
