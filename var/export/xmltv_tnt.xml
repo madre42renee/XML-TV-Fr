@@ -135,7 +135,7 @@
     </credits>
     <category lang="fr">Actualites</category>
     <category lang="fr">Mag Actualites</category>
-    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/57c9/57c9b9d31f3549578407c9e8ed43d7ab"/>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/media.prod.hawc.canal.aws.io-cplus.net/6db28b028c7df6298106975f55467719.jpg"/>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
@@ -11896,11 +11896,6 @@
   <programme start="20270101151000 +0100" stop="20270101160500 +0100" channel="TFX.fr">
     <title lang="fr">Les frères Scott</title>
     <desc lang="fr">À quelques jours de la naissance tant attendue de leur bébé, Haley (Bethany Joy Lenz) se voit surprise par ses amies, qui organisent une fête mémorable en son honneur. Alors que les rires et les célébrations résonnent, Brooke (Sophia Bush) et Julian (Austin Nichols) se lancent dans une réflexion profonde sur leur avenir et envisagent de faire une demande d'adoption, cherchant à agrandir leur famille d'une manière inattendue. Parallèlement, Millicent (Lisa Goldstein) et Micro (Robert Buckley) se retrouvent dans une compétition acharnée pour décrocher un poste de journaliste, mettant à l'épreuve leur amitié et leurs ambitions respectives. Dans ce cadre festif et émouvant, les personnages doivent naviguer entre les joies et les incertitudes de la vie, tout en redéfinissant leurs relations et leurs priorités. Chacun d'eux est confronté à des choix cruciaux qui façonneront leur avenir et leur lien à la communauté de Tree Hill.</desc>
-    <credits>
-      <director>Mark Schwahn</director>
-      <writer>Johnny Richardson</writer>
-      <writer>Mark Schwahn</writer>
-    </credits>
     <category lang="fr">Série</category>
     <icon src="https://www.programme.tv/imgre/fit/~2~program~90e01848b8ee724e.jpeg/1280x720/quality/80/les-freres-scott.avif"/>
   </programme>
@@ -11999,6 +11994,9 @@
   <programme start="20270102063000 +0100" stop="20270102065500 +0100" channel="TFX.fr">
     <title lang="fr">One Piece</title>
     <desc lang="fr">Après s'être échappés, Luffy, Bartolomeo et Desire tombent dans la mine pendant leur fuite. Pour régler le problème, Bill envoie Abellon à leur poursuite.</desc>
+    <credits>
+      <writer>Eiichiro Oda</writer>
+    </credits>
     <category lang="fr">Dessin Animé</category>
     <icon src="https://www.programme.tv/imgre/fit/~2~program~f7668dc7fe8b21a1.jpeg/1280x720/quality/80/one-piece.avif"/>
   </programme>
@@ -12014,6 +12012,9 @@
   <programme start="20270102071500 +0100" stop="20270102074000 +0100" channel="TFX.fr">
     <title lang="fr">One Piece</title>
     <desc lang="fr">Bill apparaît pour combattre l'équipage au chapeau de paille, et Desire apprend la véritable raison de la perte de son équipage. Luffy affronte Bill.</desc>
+    <credits>
+      <writer>Eiichiro Oda</writer>
+    </credits>
     <category lang="fr">Dessin Animé</category>
     <icon src="https://www.programme.tv/imgre/fit/~2~program~d72839723248a12b.jpeg/1280x720/quality/80/one-piece.avif"/>
   </programme>
@@ -12074,9 +12075,6 @@
   <programme start="20270102102500 +0100" stop="20270102105000 +0100" channel="TFX.fr">
     <title lang="fr">One Piece</title>
     <desc lang="fr">Law retrouve ses hommes dans la forêt, et l'équipage du Heart est à nouveau au complet. Dans le même temps, Wanda guide Luffy et les siens jusqu'au duc Caborage qui a demandé à voir ses sauveurs. En route, elle leur raconte les jours qui ont fait basculer Zo dans l'horreur, avec l'arrivée de Jack la sécheresse, un énorme mammouth...</desc>
-    <credits>
-      <writer>Eiichiro Oda</writer>
-    </credits>
     <category lang="fr">Dessin Animé</category>
     <icon src="https://www.programme.tv/imgre/fit/~2~program~0c7e81b2c15b078c.jpeg/1280x720/quality/80/one-piece.avif"/>
   </programme>
